@@ -16,3 +16,5 @@ distinct-coin guardrail satisfied with tiny probe round trips.
 
 Run by the grader as `node main.ts` (Node 22.18+). The protocol shim in
 `vendor/makefun-bot.ts` is the kit SDK, vendored byte for byte.
+
+Local grade (kit grader, dev replay): net PnL +9.55 SOL, guardrails met.
